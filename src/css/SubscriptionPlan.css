@@ -1,0 +1,53 @@
+.plans-page{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: transparent;
+    min-height: calc(100vh - 60px);
+    overflow: hidden;
+}
+
+.plans-page::before {
+    content: "";
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100vw;
+    height: calc(100vh - 60px);
+    background-image: url("../assets/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.3);
+    z-index: -1;
+}
+
+
+.plans-page h1{
+    text-align: center;
+    margin: 20px 0;
+    color: white;
+}
+
+.plans-container{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap:20px ;
+}
+
+.plan-card{
+    width: 100%;
+    max-width: 300px;
+    border-radius: 8px;
+    border: 1px solid grey;
+    padding: 40px;
+    background-color: #080e18b6;
+    color:white;
+}
+
+.plan-card > ul{
+    margin: 15px 0 20px 0;
+}
+.plan-card > ul li{
+    margin-left: 20px;
+}

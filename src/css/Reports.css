@@ -1,0 +1,430 @@
+.reports{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: transparent;
+    min-height: calc(100vh - 60px);
+    overflow: hidden;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.reports::before {
+    content: "";
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100vw;
+    height: calc(100vh - 60px);
+    background-image: url("../assets/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.3);
+    z-index: -1;
+}
+
+.report-list {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card-list,.no-card-list{
+    margin: 10px auto;
+    background-color: #080e18b6;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-list-left-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.card-list-right-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.domain-info h1 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.domain-info p {
+    margin: 5px 0 0 0;
+    color: #8a92a1;
+    font-size: 0.9rem;
+}
+
+.btn-configure {
+    padding: 8px 16px;
+    background: linear-gradient(90deg, #13a3ff, #bb6bff);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-configure:hover:not(:disabled) {
+    background: linear-gradient(90deg, #0086cc, #9b59b6);
+}
+
+.btn-configure:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.no-card-list {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px;
+}
+
+.no-card-list .icon-globe {
+    margin-bottom: 20px;
+    color: #6a7686;
+}
+
+.no-card-list h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.no-card-list p {
+    color: #8a92a1;
+    margin-bottom: 0;
+}
+
+.report-list p {
+    position: relative;
+    z-index: 1;
+}
+
+.refresh-btn:hover {
+    background: linear-gradient(90deg, #0086cc, #9b59b6) !important;
+    transform: translateY(-1px);
+    transition: all 0.2s ease;
+}
+
+.demo-notice {
+    background: rgba(243, 156, 18, 0.1);
+    border: 1px solid rgba(243, 156, 18, 0.3);
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 20px auto;
+    max-width: 1000px;
+    position: relative;
+    z-index: 1;
+}
+
+.demo-notice p {
+    color: #f39c12;
+    margin: 0;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    overflow: hidden;
+}
+
+.modal-content {
+    background: #080e18;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    width: 90%;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+    color: white;
+    position: relative;
+}
+
+/* Custom dark scrollbar for modal */
+.modal-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.modal-content::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 3px;
+}
+
+.modal-content::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+}
+
+.modal-content::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Firefox scrollbar */
+.modal-content {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.2) rgba(255, 255, 255, 0.05);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.modal-header h2 {
+    margin: 0;
+    color: white;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-btn:hover {
+    color: #ff6b6b;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.demo-banner {
+    background: rgba(52, 152, 219, 0.1);
+    border: 1px solid rgba(52, 152, 219, 0.3);
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+.demo-banner p {
+    color: #3498db;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.report-summary {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.report-summary h3 {
+    margin-top: 0;
+    color: #13a3ff;
+}
+
+.vulnerabilities h3 {
+    color: #13a3ff;
+    margin-bottom: 15px;
+}
+
+.vulnerability-item {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.severity {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    min-width: 60px;
+    text-align: center;
+    height: fit-content;
+}
+
+.severity.low {
+    background: rgba(46, 204, 113, 0.2);
+    color: #2ecc71;
+}
+
+.severity.medium {
+    background: rgba(243, 156, 18, 0.2);
+    color: #f39c12;
+}
+
+.severity.high {
+    background: rgba(231, 76, 60, 0.2);
+    color: #e74c3c;
+}
+
+.severity.critical {
+    background: rgba(192, 57, 43, 0.2);
+    color: #c0392b;
+}
+
+.vuln-details h4 {
+    margin: 0 0 8px 0;
+    color: white;
+}
+
+.vuln-details p {
+    margin: 4px 0;
+    color: #8a92a1;
+    font-size: 0.9rem;
+}
+
+.api-note {
+    background: rgba(155, 89, 182, 0.1);
+    border: 1px solid rgba(155, 89, 182, 0.3);
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+.api-note p {
+    color: #9b59b6;
+    margin: 0;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.cvss-score {
+    font-size: 0.7rem;
+    margin-top: 2px;
+    opacity: 0.8;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.page-btn {
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #8a92a1;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    min-width: 70px;
+}
+
+.page-btn:hover:not(:disabled) {
+    background: linear-gradient(90deg, #13a3ff, #bb6bff);
+    color: white;
+    border-color: transparent;
+    transform: translateY(-1px);
+}
+
+.page-btn:disabled {
+    background: rgba(255, 255, 255, 0.05);
+    color: #4a5568;
+    cursor: not-allowed;
+    opacity: 0.5;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.page-indicators {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.page-number {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+    color: #8a92a1;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-number:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    transform: scale(1.1);
+}
+
+.page-number.active {
+    background: linear-gradient(90deg, #13a3ff, #bb6bff);
+    color: white;
+    border-color: transparent;
+    transform: scale(1.1);
+}
+
+.page-ellipsis {
+    color: #8a92a1;
+    font-size: 0.9rem;
+    padding: 0 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+}
+
+.modal-overlay {
+    backdrop-filter: blur(2px);
+}
+
+.modal-content {
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

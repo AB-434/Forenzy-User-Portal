@@ -1,0 +1,78 @@
+.dns-card {
+    background-color: #080e18b6;
+    border: 1px solid #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    color: white;
+    margin: auto;
+}
+
+.dns-heading {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.dns-heading h3 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.dns-heading p {
+    margin: 2px 0 0;
+    font-size: 0.9rem;
+    color: #8a92a1;
+}
+
+.dns-field {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.dns-field label {
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.dns-input-wrapper {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    background-color: #0a0b10;
+    border-radius: 6px;
+    padding: 8px 12px;
+    border: 1px solid #2d2f36;
+    gap: 10px;
+}
+
+.dns-input-wrapper input,
+.dns-input-wrapper textarea {
+    background: transparent;
+    border: none;
+    color: white;
+    flex: 1;
+    resize: none;
+    font-family: monospace;
+    font-size: 0.9rem;
+    align-items: center;      /* <-- Add this */
+    box-sizing: border-box;
+}
+
+.dns-input-wrapper input:focus,
+.dns-input-wrapper textarea:focus {
+    outline: none;
+}
+
+.copy-icon {
+    cursor: pointer;
+    color: #aaa;
+    transition: color 0.2s ease;
+}
+
+.copy-icon:hover {
+    color: white;
+}

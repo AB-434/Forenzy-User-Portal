@@ -1,0 +1,17 @@
+.title{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+.heading {
+    font-size: 1.9rem;
+    color: white;
+    margin-top: 1.8rem;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: #8a99ac;
+    margin-top: 0.5rem;
+}

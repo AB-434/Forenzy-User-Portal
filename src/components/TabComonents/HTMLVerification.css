@@ -1,0 +1,59 @@
+.vu-card {
+  flex-direction: column;
+  background-color: #080e18b6;
+  border: 1px solid #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  color: white;
+  margin: auto;
+}
+
+.vu-heading {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.vu-heading h3 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.vu-heading p {
+    margin: 2px 0 0;
+    font-size: 0.9rem;
+    color: #8a92a1;
+}
+
+.vu-btn,.vu-file-row{
+  margin-top: 8px;
+  padding: 8px 0;
+  border-radius: 8px;
+  border: 1px solid white;
+  background-color: #0a0b10;;
+}
+.vu-download-row{
+  margin: 10px 0;
+}
+
+.vu-download-row p{
+  text-align: center;
+  color: #8a92a1;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.vu-file-input {
+  display: none;
+}
+
+.vu-chooser {
+  background: #0a0b10;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}

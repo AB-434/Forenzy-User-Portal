@@ -1,0 +1,99 @@
+.cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.card{
+    border: 1px solid white;
+    border-radius: 8px;
+    width: 285px;
+    height: 185px;
+    color: white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+}
+
+.icon{
+    width: 50px;
+    height: 50px;
+    padding: 12px;
+    border-radius: 8px;
+    align-items: center;
+    display: flex;
+}
+
+.card h1{
+    margin: 0.9rem 0;
+    font-size: 1.1rem;
+}
+
+.card p{
+    color: #6f7a8b;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.shield{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background:linear-gradient(90deg,#13a3ff,#bb6bff);
+    font-weight: bold;
+    padding: 20px;
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: black;
+}
+
+.body1{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 60px);
+    position: relative;
+    z-index: 1;
+}
+
+
+.heading{
+    font-size: 3rem;
+    color: #13a3ff;
+    margin-bottom: 0.5rem;
+}
+
+.description{
+    text-align: center;
+    max-width: 700px;
+    font-size: 1.3rem;
+    color: #8e9cb1;
+    word-wrap: break-word;
+}
+
+.cards{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 1.9rem 0;
+    gap: 1.6rem;
+    
+}
+
+.body1 button{
+    width: 10%;
+    color: black;
+    font-weight: 700;
+    margin-top: 1rem;
+    background:linear-gradient(90deg,#13a3ff,#bb6bff);
+}
+
+.body1 button:hover{
+    background:linear-gradient(90deg,#13a5ffa8,#ba6bffa8)
+}

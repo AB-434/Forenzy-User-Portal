@@ -1,0 +1,10 @@
+/* Main content container to account for fixed navbar */
+.main-content {
+  padding-top: 60px; /* Just navbar height */
+  min-height: 100vh;
+}
+
+/* Login content without navbar - preserve original styling */
+.login-content {
+  /* No styles - let SignupPage handle its own styling */
+}

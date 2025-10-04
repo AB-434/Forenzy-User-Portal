@@ -1,0 +1,162 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: #0d2d3f;
+    color: #fff;
+    padding: 15px 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+}
+
+.nav-left img {
+    height: 40px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.hamburger {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.nav-center {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+}
+
+.passive-link {
+    color: white;
+    text-decoration: none;
+    transition: color 0.4s ease-in-out;
+}
+
+.active-link {
+    color: #01c3f6;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #01c3f6;
+}
+
+
+.nav-right {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-right: 20px;
+    align-items: center;
+}
+
+.subscription {
+    text-decoration: none;
+    background-color: #8A2BE2;
+    padding: 8px 10px;
+    border-radius: 10px;
+    color: white;
+}
+
+
+.nav-center li:hover {
+    color: #00bfff;
+}
+
+.profile {
+    position: relative;
+    cursor: pointer;
+}
+
+.profile p {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-color: #01c3f6;
+    font-size: 18px;
+}
+
+.dropdown {
+    position: absolute;
+    right: 0;
+    top: 60px;
+    background-color: #1B263B;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    min-width: 150px;
+    padding: 10px 0;
+}
+
+.dropdown a,
+.dropdown-btn {
+    display: block;
+    width: 100%;
+    padding: 10px 15px;
+    color: white;
+    background: none;
+    border: none;
+    text-align: left;
+    font-size: 1rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.dropdown a:hover,
+.dropdown-btn:hover {
+    background-color: #415A77;
+}
+
+
+
+@media screen and (max-width:768px) {
+    .nav-left img {
+        height: 30px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+
+    .nav-center,
+    .nav-right {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #111;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .nav-center.active,
+    .nav-right.active {
+        display: flex;
+    }
+
+    .nav-center li,
+    .nav-center li {
+        margin: 10px 0;
+    }
+}

@@ -1,0 +1,373 @@
+.step2 {
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    min-height: calc(100vh - 60px);
+    background: transparent;
+    position: relative;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.step2::before {
+    content: "";
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100vw;
+    height: calc(100vh - 60px);
+    background-image: url("../assets/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.3);
+    z-index: -1;
+}
+
+.body2 {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    width: 65%;
+    max-width: 1200px;
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+.heading {
+    font-size: 1.9rem;
+    color: white;
+    margin-top: 1.8rem;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: #8a99ac;
+    margin-top: 1rem;
+}
+
+.card-form {
+    border-radius: 10px;
+    border: 1px solid white;
+    padding: 25px;
+    margin-top: 2rem;
+    width: 100%;
+    max-width: 965px;
+    box-sizing: border-box;
+    background-color: #080e18b6;
+    color: white;
+}
+.add-site {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+}
+
+
+.add-site h2 {
+    font-size: 1.2rem;
+}
+
+.icon-plus {
+    border-radius: 8px;
+    padding: 8px;
+    color: #019cea;
+    background-color: #0c3047;
+    margin-right: 10px;
+}
+
+
+.input-field {
+    width: 100%;
+    /* background-color: red; */
+    color: white;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 20px ;
+    
+}
+
+.ip-box{
+    flex-direction: row;
+}
+.ip-box input{
+    margin-right: 20px;
+    background-color: #0c0e15;
+}
+
+.correct-input,
+.error-input {
+    flex-shrink: 0;
+    flex: 1;
+    max-width: 750px;
+    height: 40px;
+    padding: 10px;
+    color: white;
+    border-radius: 6px;
+    box-sizing: border-box;
+    margin-right: 10px;
+}
+.correct-input {
+    
+    border: 1px solid white;
+}
+
+.error-input {
+    border: 1px solid red;
+    outline: none;
+}
+
+.add-site-btn {
+    width: 20%;
+    max-width: 130px;
+    height: 40px;
+    font-size: 0.8rem;
+    color: #0c0e15;
+    font-weight: bold;
+    background: linear-gradient(90deg, #13a3ff, #bb6bff);
+}
+
+
+.error-input:focus {
+    border-color: red;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+}
+
+.error-text {
+    font-size: 0.9rem;
+    font-weight: 100;
+    color: red;
+    margin-top: 5px;
+}
+
+.no-card-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 965px;
+    border-radius: 10px;
+    border: 1px solid white;
+    padding: 30px;
+    margin-top: 2rem;
+    box-sizing: border-box;
+    gap: 20px;
+    background-color: #080e18b6;
+    color: white;
+}
+
+.card-list {
+    width: 100%;
+    max-width: 965px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    border: 1px solid white;
+    padding: 20px;
+    margin-top: 1.2rem;
+    box-sizing: border-box;
+    gap: 20px;
+    align-items: center;
+    background-color: #080e18b6;
+    color: white;
+}
+
+.card-list-left-item{
+    display: flex;
+    flex-direction: row;
+}
+
+.card-list-right-item{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.btn-configure{
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 120px;
+    background-color: #0c0e15;
+    border: 1px solid white;
+}
+.icon-globe {
+    border-radius: 50%;
+    color: #8896aa;
+    padding: 15px;
+    background-color: #171b26;
+}
+.icon-globe-list {
+    width: 50px;
+    border-radius: 8px;
+    margin: 10px;
+    color: #8896aa;
+    padding: 13px;
+    background-color: #171b26;
+}
+
+.no-card-list h1,
+.card-list h1 {
+    font-size: 1.1rem;
+    color: white;
+    margin: 0.5rem 0;
+}
+
+.no-card-list p,
+.card-list p {
+    font-size: 0.9rem;
+    color: #596371;
+}
+
+.btn-action {
+    width: 98%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 2rem 0;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.btn-action button {
+    width:100%;
+    max-width: 150px;
+    background: linear-gradient(90deg, #13a3ff, #bb6bff);
+}
+
+.domain-status{
+    align-items: center;
+    gap: 5px;
+    display: flex;
+    flex-direction: row;
+}
+
+@media (max-width: 992px) {
+    .no-card-list,
+    .card-list {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Domain card skeleton styles */
+.card-list.skeleton {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: skeleton-pulse 1.5s ease-in-out infinite alternate;
+}
+
+.skeleton-icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+}
+
+.skeleton-text {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+.skeleton-title {
+    height: 20px;
+    width: 150px;
+}
+
+.skeleton-status {
+    height: 16px;
+    width: 120px;
+}
+
+.skeleton-button {
+    width: 100px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+}
+
+.skeleton-cross {
+    width: 30px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.pagination-btn {
+    padding: 8px 16px;
+    background: linear-gradient(90deg, #13a3ff, #bb6bff);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.pagination-btn:disabled {
+    background: rgba(255, 255, 255, 0.2);
+    cursor: not-allowed;
+}
+
+.pagination-info {
+    color: white;
+    font-size: 14px;
+}
+
+@keyframes skeleton-pulse {
+    0% {
+        opacity: 0.6;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .body2 {
+        width: 90%;
+    }
+
+    .card-form {
+        padding: 15px;
+    }
+
+    .add-site {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .add-site button {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .add-site-btn{
+        width: 90px;
+        font-size: 0.7rem;
+    }
+
+    
+    .btn-action {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-action button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: none;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.3);
+  z-index: -1;
+}
+
+.container {
+  background-color: transparent;
+  height: 100vh;
+  align-items: baseline;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left Section */
+.left-section {
+  flex: 1;
+  color: white;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.left-section h1 {
+  max-width: 560px;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.left-section ul {
+  list-style: none;
+}
+
+.left-section li {
+  max-width: 560px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.icon {
+  margin-right: 10px;
+}
+
+.list-items{
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/* Right Section */
+.right-section {
+  height: 100vh;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo{
+  height: 40px;
+}
+
+.form-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.checkbox {
+  font-size: 0.9rem;
+  margin: 10px 0;
+  display: block;
+}
+
+.password-input-container {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-container input {
+  padding-right: 40px;
+}
+
+/* Hide browser default password reveal icons */
+.password-input-container input::-ms-reveal,
+.password-input-container input::-ms-clear {
+  display: none;
+}
+
+.password-input-container input::-webkit-credentials-auto-fill-button,
+.password-input-container input::-webkit-strong-password-auto-fill-button {
+  display: none !important;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+  display: flex;
+  align-items: center;
+}
+
+.password-toggle:hover {
+  color: #00a8ff;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #00a8ff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover {
+  background: #0086cc;
+}
+
+.login-text {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.login-text span {
+  cursor: pointer;
+  color: #00a8ff;
+}

@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
+}
+
+.scanner-page {
+    position: relative;
+    background-color: transparent;
+    min-height: calc(100vh - 60px);
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.scanner-page::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../assets/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.3);
+    z-index: -1;
+}
+
+/* css is for NavSteps*/
+
+/* .on-step {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-weight: bold;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 1em;
+    background: linear-gradient(90deg, #13a3ff, #bb6bff);
+}
+    
+.stp-cnt {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #171b26;
+    font-weight: bold;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.step {
+    font-size: 0.8rem;
+    margin: 0 20px;
+    color: #6f7a8b;
+}
+
+.step-line {
+    width: 50px;
+    height: 1px;
+    background-color: gray;
+    color: #0c0e15;
+} */
+
+
+
